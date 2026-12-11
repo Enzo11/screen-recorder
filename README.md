@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Enzo11/screen-recorder/master/assets/hero.svg" width="100%" alt="SCREEN RECORDER animated banner" />
+
+</div>
+
 # Screen Recorder
 
 A small screen-recording experiment.
